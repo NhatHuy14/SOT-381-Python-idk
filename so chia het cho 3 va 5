@@ -1,0 +1,6 @@
+def chia_het_cho_3_va_5
+n=int(input("nhap so nguyen:"))
+if n%3==0 and n%5==0:
+ print ("n chia het cho 3 va 5")
+else
+ print ("n khong chia het cho 3 va 5")
